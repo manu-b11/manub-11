@@ -1,19 +1,19 @@
-# 👋 Hi there! I'm Manuela
+# 👋 Hi I'm Manuela
 
-### 💻 Software Engineering Student | Full Stack Developer
+### Software Engineering Student | Full Stack Developer
 
 I enjoy learning by building clean, user-focused applications with reliable backend logic.
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
 I’m a Software Engineering student gaining hands-on experience in full stack development. I focus on building user-focused solutions with a good user experience, a well-structured codebase, and solid development practices as I continue to grow as a developer.
 
-- 🔭 Currently working on projects that integrate frontend and backend
-- 🌱 Continuously improving my skills in design patterns and software architecture
-- 💡 Interested in clean architecture and maintainable code
-- 📍 Based in Medellín, Colombia
+- Currently working on projects that integrate frontend and backend
+- Continuously improving my skills in design patterns and software architecture
+- Interested in clean architecture and maintainable code
+- Based in Medellín, Colombia
 
 ---
 
